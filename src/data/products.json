@@ -1,0 +1,225 @@
+{
+  "steps": [
+    {
+      "id": "cameras",
+      "category": "Cameras",
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "products": [
+        {
+          "id": "cam-v4",
+          "name": "Wyze Cam v4",
+          "description": "The clearest Wyze Cam ever made.",
+          "learnMoreUrl": "#",
+          "badge": "Save 22%",
+          "icon": "camera-indoor",
+          "image": "/products/cam-v4.png",
+          "compareAtPrice": 35.98,
+          "price": 27.98,
+          "variants": [
+            { "id": "white", "label": "White", "swatch": "#F4F1EA" },
+            { "id": "grey", "label": "Grey", "swatch": "#9AA0AC" },
+            { "id": "black", "label": "Black", "swatch": "#1C1F24" }
+          ],
+          "seed": { "white": 1 }
+        },
+        {
+          "id": "cam-pan-v3",
+          "name": "Wyze Cam Pan v3",
+          "description": "360\u00b0 pan and 180\u00b0 tilt security camera.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "camera-pan",
+          "image": "/products/cam-pan-v3.png",
+          "compareAtPrice": 39.98,
+          "price": 34.98,
+          "variants": [
+            { "id": "white", "label": "White", "swatch": "#F4F1EA" },
+            { "id": "black", "label": "Black", "swatch": "#1C1F24" }
+          ],
+          "seed": { "white": 2 }
+        },
+        {
+          "id": "cam-floodlight-v2",
+          "name": "Wyze Cam Floodlight v2",
+          "description": "2K floodlight camera with a 160\u00b0 wide-angle view for your garage.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "floodlight",
+          "image": "/products/cam-floodlight-v2.png",
+          "compareAtPrice": 89.98,
+          "price": 69.98,
+          "variants": [
+            { "id": "white", "label": "White", "swatch": "#F4F1EA" },
+            { "id": "black", "label": "Black", "swatch": "#1C1F24" }
+          ],
+          "seed": {}
+        },
+        {
+          "id": "cam-duo-doorbell",
+          "name": "Wyze Duo Cam Doorbell",
+          "description": "Two cameras. Two views. Double the porch protection.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "doorbell",
+          "image": "/products/sense-hub.png",
+          "compareAtPrice": null,
+          "price": 69.98,
+          "variants": null,
+          "seed": {}
+        },
+        {
+          "id": "cam-battery-pro",
+          "name": "Wyze Battery Cam Pro",
+          "description": "Protect anywhere. See everything in 2.5K HDR.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "camera-battery",
+          "image": "/products/cam-v4.png",
+          "compareAtPrice": null,
+          "price": 89.98,
+          "variants": [
+            { "id": "white", "label": "White", "swatch": "#F4F1EA" },
+            { "id": "black", "label": "Black", "swatch": "#1C1F24" }
+          ],
+          "seed": {}
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "category": "Plan",
+      "title": "Choose your plan",
+      "icon": "shield",
+      "products": [
+        {
+          "id": "plan-basic",
+          "name": "Cam Basic",
+          "namePrefix": "Cam",
+          "nameAccent": "Basic",
+          "description": "Cloud clips and mobile alerts for a single camera.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "shield-outline",
+          "image": "/products/microsd.png",
+          "compareAtPrice": null,
+          "price": 1.99,
+          "unit": "/mo",
+          "variants": null,
+          "seed": {}
+        },
+        {
+          "id": "plan-unlimited",
+          "name": "Cam Unlimited",
+          "namePrefix": "Cam",
+          "nameAccent": "Unlimited",
+          "description": "Unlimited cloud recording across every camera on your account.",
+          "learnMoreUrl": "#",
+          "badge": "Save 23%",
+          "icon": "shield-check",
+          "image": "/products/Layer_1.png",
+          "compareAtPrice": 12.99,
+          "price": 9.99,
+          "unit": "/mo",
+          "variants": null,
+          "seed": { "default": 1 }
+        }
+      ]
+    },
+    {
+      "id": "sensors",
+      "category": "Sensors",
+      "title": "Choose your sensors",
+      "icon": "sensor",
+      "products": [
+        {
+          "id": "sense-motion",
+          "name": "Wyze Sense Motion Sensor",
+          "description": "Pet-friendly motion detection for hallways and rooms.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "sensor-motion",
+          "image": "/products/sense-motion.png",
+          "compareAtPrice": null,
+          "price": 29.99,
+          "variants": null,
+          "seed": { "default": 2 }
+        },
+        {
+          "id": "sense-entry",
+          "name": "Wyze Sense Entry Sensor",
+          "description": "Detects when doors or windows are opened.",
+          "learnMoreUrl": "#",
+          "badge": "Save 15%",
+          "icon": "sensor-entry",
+          "image": "/products/sense-motion.png",
+          "compareAtPrice": 19.99,
+          "price": 16.99,
+          "variants": null,
+          "seed": {}
+        },
+        {
+          "id": "sense-hub",
+          "name": "Wyze Sense Hub (Required)",
+          "description": "Connects every Sense sensor to your Wi-Fi network.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "hub",
+          "image": "/products/sense-hub.png",
+          "compareAtPrice": 29.92,
+          "price": 0,
+          "minQty": 1,
+          "variants": null,
+          "seed": { "default": 1 }
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "category": "Accessories",
+      "title": "Add extra protection",
+      "icon": "plus-shield",
+      "products": [
+        {
+          "id": "acc-microsd",
+          "name": "Wyze MicroSD Card (256GB)",
+          "description": "Local backup storage for any Wyze camera.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "sd-card",
+          "image": "/products/microsd.png",
+          "compareAtPrice": null,
+          "price": 20.98,
+          "variants": null,
+          "seed": { "default": 2 }
+        },
+        {
+          "id": "acc-smoke",
+          "name": "Wyze Smoke & CO Detector",
+          "description": "Combined smoke and carbon monoxide alarm, app-connected.",
+          "learnMoreUrl": "#",
+          "badge": "Save 18%",
+          "icon": "smoke",
+          "image": "/products/cam-floodlight-v2.png",
+          "compareAtPrice": 79,
+          "price": 65,
+          "variants": null,
+          "seed": {}
+        },
+        {
+          "id": "acc-warranty",
+          "name": "Extended Warranty (2yr)",
+          "description": "Covers hardware replacement beyond the standard warranty.",
+          "learnMoreUrl": "#",
+          "badge": null,
+          "icon": "warranty",
+          "image": "/products/sense-hub.png",
+          "compareAtPrice": null,
+          "price": 24.99,
+          "variants": null,
+          "seed": {}
+        }
+      ]
+    }
+  ]
+}
